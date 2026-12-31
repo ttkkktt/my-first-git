@@ -1,2 +1,0 @@
-exol
-read
